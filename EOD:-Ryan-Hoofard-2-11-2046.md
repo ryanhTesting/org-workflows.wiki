@@ -1,0 +1,4 @@
+* This morning I hopped in the DDI working session to shadow some of the github teams work which was awesome.  Its always cool seeing a client getting excited about the tools they are getting exposed to as well as checking out some of the github features I never knew existed.
+* Paired with Joe on getting a python debugger setup in vscode and troubleshooting some sdc stuff which was incredibly thorough and insightful as always.  After that I worked on getting it setup locally and removing the left over references to datadog that was causing some issues
+* Last part of my day was spent pairing with Alex about some next steps I could take with the sdc. Started looking into the unit testing tools they've used in order to work on getting their code coverage higher.
+* Otherwise worked on creating my own composite actions and reusable workflows.
